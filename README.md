@@ -1,3 +1,5 @@
+> **Archived.** This project is now part of [LLM-Routing-Guards-And-Calibration-Pipeline](https://github.com/rishika1099/LLM-Routing-Guards-And-Calibration-Pipeline), where it is developed further. Its code, results and history are in [`sources/AI-Intent-Router-Eval-Kit`](https://github.com/rishika1099/LLM-Routing-Guards-And-Calibration-Pipeline/tree/main/sources/AI-Intent-Router-Eval-Kit).
+
 # Eval Kit
 
 How to decide whether an intent router is ready for a customer's users, and at what setting. A
